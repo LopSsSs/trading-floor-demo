@@ -1,0 +1,17 @@
+:root { color-scheme: dark; font-family: 'Segoe UI', Arial, sans-serif; background: #080a0c; color: #eef1ea; }
+* { box-sizing: border-box; }
+html, body, #root { margin: 0; height: 100%; }
+body { overflow: hidden; }
+button { font: inherit; cursor: pointer; }
+
+/* Pantalla de acceso */
+.login { min-height: 100vh; display: grid; place-items: center; padding: 16px; background: #080a0c; }
+.login form { width: min(340px, 100%); display: grid; gap: 12px; padding: 28px 24px; border: 1px solid #1d2a1f; border-radius: 12px; background: #0e1214; }
+.login h1 { margin: 0; font-size: 22px; letter-spacing: 2px; color: #b6ff3b; }
+.login p { margin: 0 0 6px; color: #aab2a8; font-size: 14px; }
+.login input { padding: 12px; font-size: 16px; border-radius: 8px; border: 1px solid #2a3a2c; background: #080a0c; color: #eef1ea; }
+.login input:focus { outline: 2px solid #b6ff3b; outline-offset: 1px; }
+.login button { padding: 12px; font-size: 16px; font-weight: 700; border: 0; border-radius: 8px; background: #b6ff3b; color: #0a0d0a; cursor: pointer; }
+.login button:disabled { opacity: .5; cursor: default; }
+.login em { color: #ff6b6b; font-style: normal; font-size: 14px; }
+button.logout { cursor: pointer; background: transparent; }
